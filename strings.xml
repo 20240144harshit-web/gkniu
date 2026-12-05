@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Sticker Battery</string>
+    <string name="service_desc">Status bar par sticker aur battery percentage dikhata hai. Screen ka koi data read nahi karta.</string>
+</resources>
